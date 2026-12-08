@@ -25,7 +25,6 @@ header p{margin:4px 0 0;opacity:.85}
 .btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .btn{color:#fff;text-decoration:none;border:1px solid #ffffff55;border-radius:10px;padding:9px 16px;font-weight:600;font-size:14.5px}
 .btn.p{background:var(--accent);border-color:var(--accent);color:#10222B}
-.save-contact{background:#fff;color:#10222B;border-color:#fff;cursor:pointer;font:600 14.5px 'Archivo',system-ui,sans-serif}.save-contact:hover{filter:brightness(.94)}
 section{padding:26px 24px;border-top:1px solid var(--line)}
 header+section{border-top:0}
 h2{margin:0 0 14px;font-size:20px;font-weight:700}
@@ -66,7 +65,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
   </div>
   <div class="btns">
     <a class="btn p" href="tel:+201004358925"><span class="en">Call</span><span class="ar">اتصال</span></a>
-    <button class="btn save-contact" id="saveContact" type="button"><span class="en">Save Contact</span><span class="ar">حفظ جهة الاتصال</span></button>
     <a class="btn" href="https://wa.me/201004358925"><span class="en">WhatsApp</span><span class="ar">واتساب</span></a>
     <a class="btn" href="mailto:mohamedgamal051986@gmail.com"><span class="en">Email</span><span class="ar">ايميل</span></a>
     <a class="btn" href="https://www.linkedin.com/in/mohamed-gamal-abu-issa/">LinkedIn</a>
@@ -122,50 +120,6 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
   set(s);
   var f=document.getElementById('full');document.getElementById('qrb').addEventListener('click',function(){f.classList.add('on')});f.addEventListener('click',function(){f.classList.remove('on')});
   b.addEventListener('click',function(){set(h.lang==='en'?'ar':'en')});
-  document.getElementById('saveContact').addEventListener('click', async function(){
-    var button=this;
-    var original=button.innerHTML;
-    button.disabled=true;
-    try {
-      var response=await fetch('Pi7_Tool_Mohamed%20Gamal.jpg');
-      if(!response.ok) throw new Error('Photo could not be loaded');
-      var photoBlob=await response.blob();
-      var reader=new FileReader();
-      var photoBase64=await new Promise(function(resolve,reject){
-        reader.onload= function(){resolve(String(reader.result).split(',')[1])};
-        reader.onerror=reject;
-        reader.readAsDataURL(photoBlob);
-      });
-      var vcard=[
-        'BEGIN:VCARD',
-        'VERSION:3.0',
-        'N:Abu Issa;Mohamed Gamal;;;',
-        'FN:Eng. Mohamed Gamal Abu Issa',
-        'ORG:Indomie Egypt',
-        'TITLE:Engineering Manager',
-        'TEL;TYPE=CELL,VOICE:+201004358925',
-        'EMAIL;TYPE=INTERNET:mohamedgamal051986@gmail.com',
-        'URL:https://mohamedgamal051986.github.io/Mohamed-Gamal/',
-        'URL:https://www.linkedin.com/in/mohamed-gamal-abu-issa/',
-        'PHOTO;ENCODING=b;TYPE=JPEG:' + photoBase64,
-        'END:VCARD'
-      ].join('\r\n');
-      var file=new Blob([vcard],{type:'text/vcard;charset=utf-8'});
-      var url=URL.createObjectURL(file);
-      var link=document.createElement('a');
-      link.href=url;
-      link.download='Mohamed-Gamal-Abu-Issa.vcf';
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-      setTimeout(function(){URL.revokeObjectURL(url)},1500);
-    } catch(error) {
-      alert(h.lang==='ar'?'تعذر تحميل الصورة. تأكد من أن ملف الصورة موجود بجوار index.html.':'Could not load the photo. Make sure the image file is next to index.html.');
-    } finally {
-      button.disabled=false;
-      button.innerHTML=original;
-    }
-  });
 })();
 </script>
 </body>
