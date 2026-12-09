@@ -44,15 +44,6 @@
         --shadow:0 10px 30px rgba(16,24,35,.10);
         --radius:14px;
       }
-      @media (prefers-color-scheme: dark){
-        :root{
-          --bg:#0a0f16; --surface:#131c29; --surface2:#0f1622;
-          --ink:#edf2f8; --ink2:#9db0c6; --line:#26334a;
-          --accent:#f0a92e; --accent-strong:#f5bc55; --accent-soft:#2c2310;
-          --ok:#5cc98a; --ok-bg:#12291c; --warn:#eec25e; --warn-bg:#2c2310;
-          --shadow:0 10px 30px rgba(0,0,0,.45);
-        }
-      }
       *{ box-sizing:border-box; }
       html{ scroll-behavior:smooth; }
       body{
@@ -289,9 +280,9 @@
 html[lang=ar] #process .legacy-st .en{display:none}
 html[lang=ar] #process .legacy-st .ar{display:inline}
 #videoPresentation video{display:block;width:100%;height:auto;border-radius:16px;background:#000;border:1px solid var(--line,#d3e2f7)}
-.legacy-infographic{width:calc(100% - 40px);max-width:1160px;box-sizing:border-box;margin:24px auto;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card);overflow:hidden}
+.legacy-infographic{width:calc(100% - 40px);max-width:1040px;box-sizing:border-box;margin:24px auto;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
 .legacy-infographic h3{margin:0 0 12px}
-.legacy-infographic img{display:block;width:100%;max-height:420px;height:auto;object-fit:contain;border-radius:10px;cursor:zoom-in;background:var(--surface2)}
+.legacy-infographic img{display:block;width:100%;max-width:100%;max-height:none;height:auto;object-fit:contain;object-position:center;border-radius:10px;cursor:zoom-in;background:transparent}
 .legacy-infographic p,.contact-qr p{color:var(--muted);font-size:14px}
 .contact-qr{margin-top:26px;padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center}
 .contact-qr h3{margin:0 0 12px}
@@ -387,6 +378,13 @@ html[data-theme="dark"] .strip{background:var(--accent-soft);border-color:var(--
 html[data-theme="dark"] .theme-moon{display:none}
 html[data-theme="dark"] .theme-sun{display:block}
 @media(max-width:760px){.theme-toggle{width:46px;height:46px;min-width:46px}}
+</style>
+
+<style id="theme-consistency-fix">
+/* One user-selected theme across the entire page; no OS preference overrides. */
+html[data-theme="light"] body, html[data-theme="dark"] body { background:var(--bg); color:var(--ink); }
+html[data-theme="light"] .legacy-infographic, html[data-theme="dark"] .legacy-infographic { background:var(--surface); border-color:var(--line); }
+html[data-theme="light"] .legacy-infographic img, html[data-theme="dark"] .legacy-infographic img { background:transparent; }
 </style>
 </head>
 <body>
