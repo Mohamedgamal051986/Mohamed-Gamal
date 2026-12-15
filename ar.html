@@ -731,22 +731,19 @@ main section[id],#contact,#top{scroll-margin-top:calc(var(--hh) + var(--mh) + 10
 
 
 <style id="header-fix-2026-12-15">
-header.site .bar{flex-wrap:nowrap}
-header.site .brand{flex:0 1 auto;min-width:0;white-space:normal}
-header.site .who{min-width:0}
-header.site .who b{display:block;line-height:1.15}
-header.site nav.main{flex:0 1 auto;flex-wrap:nowrap;margin-inline-start:auto}
-header.site nav.main a{white-space:nowrap}
-@media (max-width:1400px){
-  header.site .brand-avatar{width:52px;height:52px;flex-basis:52px}
-  header.site .who b{font-size:17px}
-  header.site .who span{font-size:13px}
-  header.site nav.main a{font-size:13.5px;padding:8px 7px}
-  header.site .bar{gap:8px}
-}
-@media (max-width:1180px){
-  header.site .who b{font-size:15px}
-  header.site nav.main a{font-size:12.5px;padding:7px 5px}
+header.site .bar{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:10px!important}
+header.site .brand{display:flex!important;flex:0 1 auto!important;min-width:0!important;white-space:normal!important;gap:10px!important;margin-inline-end:0!important}
+header.site .brand-avatar{width:54px!important;height:54px!important;flex:0 0 54px!important}
+header.site .who{min-width:0!important}
+header.site .who b{display:block!important;font-size:19px!important;line-height:1.15!important;white-space:nowrap!important}
+header.site .who span{display:block!important;font-size:13px!important;line-height:1.25!important;white-space:nowrap!important}
+header.site nav.main{display:flex!important;flex:0 1 auto!important;flex-wrap:nowrap!important;margin-inline-start:auto!important;gap:0!important}
+header.site nav.main a{white-space:nowrap!important;font-size:13.5px!important;padding:8px 7px!important}
+@media (max-width:1250px){
+ header.site .who b{font-size:16px!important}
+ header.site .who span{font-size:12px!important}
+ header.site nav.main a{font-size:12.5px!important;padding:7px 5px!important}
+ header.site .brand-avatar{width:46px!important;height:46px!important;flex-basis:46px!important}
 }
 </style>
 </head>
@@ -923,7 +920,7 @@ header.site nav.main a{white-space:nowrap}
 <h3 data-i18n="p2t">مصنعا نودلز تحت الإنشاء</h3>
 <p data-i18n="p2d">مصنعان آخران من الصفر، قيد التنفيذ حاليًا.</p>
 </div>
-</article> <article class="proj"> <img loading="lazy" decoding="async" alt="خريطة الشرق الأوسط وشمال أفريقيا وعليها علامات موقع في مصر والعراق وليبيا والسودان وتركيا واليمن" src="img-12-middle-east-map.webp"/> <div class="body"> <span class="badge warn" data-i18n="badgeStudy">قيد الدراسة</span> <h3 data-i18n="p3t">دراسة جدوى لمصنع جديد خارج مصر</h3> <p data-i18n="p3d">مشروع مصنع نودلز جديد من الصفر خارج مصر، في مرحلة دراسة الجدوى حاليًا.</p> </div> </article>
+</article> <article class="proj"> <img loading="lazy" decoding="async" alt="خريطة الشرق الأوسط وشمال أفريقيا وعليها علامات موقع في مصر والعراق وليبيا والسودان وتركيا واليمن" src="img-12-middle-east-map.webp"/> <div class="body"> <span class="badge warn" data-i18n="badgeStudy">قيد الدراسة</span> <h3 data-i18n="p3t">نطاق عمل إقليمي، ودراسة جدوى جارية</h3> <p data-i18n="p3d">خبرة وعلاقات عمل في مصر وليبيا والسودان والعراق واليمن وتركيا، ومشروعات أخرى قيد الإعداد. وحاليًا دراسة جدوى لمشروع مصنع نودلز جديد من الصفر خارج مصر.</p> </div> </article>
 
 </div>
 </div>
@@ -1118,7 +1115,7 @@ header.site nav.main a{white-space:nowrap}
           badgeDelivered: "Delivered", badgeProgress: "In progress", badgeIndependent: "Independent project",
           p1t: "Four factories delivered", p1d: "Two instant noodle factories (one built from scratch, one existing factory completed), a seasoning packing factory for instant noodles, and a paper-cup factory.",
           p2t: "Two instant noodle factories under construction", p2d: "Two further factories built from zero, currently under way.",
-          p3t: "Feasibility study for a new factory outside Egypt", p3d: "A greenfield instant noodle factory project abroad, currently at the feasibility stage.",
+          p3t: "Regional footprint, one feasibility study under way", p3d: "Experience and working relationships across Egypt, Libya, Sudan, Iraq, Yemen and Turkey, with further projects in preparation. One greenfield instant noodle factory outside Egypt is currently at the feasibility stage.",
           aboutTitle: "About",
           aboutText: "Independent consultant for instant noodle factory projects. Electrical engineer (Helwan University) with 15+ years inside noodle manufacturing. I have taken part in 6 factory projects: 4 instant noodle factories (new and existing), a seasoning packing factory and a paper-cup factory, 4 delivered and 2 under construction. I have installed more than 12 instant noodle production lines, with projects in Egypt and abroad.",
           eduTitle: "Education", eduDegree: "Electrical Engineering", eduSchool: "Helwan University, Cairo",
@@ -1277,7 +1274,7 @@ header.site nav.main a{white-space:nowrap}
           badgeDelivered: "تم التسليم", badgeProgress: "جاري التنفيذ", badgeIndependent: "مشروع مستقل",
           p1t: "أربعة مصانع تم تسليمها", p1d: "مصنعا نودلز (واحد من الصفر وواحد قائم استكملته)، ومصنع تعبئة توابل للنودلز، ومصنع أكواب ورقية.",
           p2t: "مصنعا نودلز تحت الإنشاء", p2d: "مصنعان آخران من الصفر، قيد التنفيذ حاليًا.",
-          p3t: "دراسة جدوى لمصنع جديد خارج مصر", p3d: "مشروع مصنع نودلز جديد من الصفر خارج مصر، في مرحلة دراسة الجدوى حاليًا.",
+          p3t: "نطاق عمل إقليمي، ودراسة جدوى جارية", p3d: "خبرة وعلاقات عمل في مصر وليبيا والسودان والعراق واليمن وتركيا، ومشروعات أخرى قيد الإعداد. وحاليًا دراسة جدوى لمشروع مصنع نودلز جديد من الصفر خارج مصر.",
           aboutTitle: "نبذة",
           aboutText: "استشاري مستقل في مشاريع مصانع النودلز سريعة التحضير. مهندس كهرباء (جامعة حلوان) بخبرة أكثر من 15 سنة داخل صناعة النودلز. شاركت في 6 مشاريع مصانع: 4 مصانع نودلز (جديدة وقائمة)، ومصنع تعبئة توابل، ومصنع أكواب ورقية، منها 4 تم تسليمها و2 قيد الإنشاء. وركّبت أكثر من 12 خط إنتاج نودلز سريعة التحضير، بمشاريع داخل مصر وخارجها.",
           eduTitle: "التعليم", eduDegree: "هندسة كهربائية", eduSchool: "جامعة حلوان، القاهرة",
