@@ -711,6 +711,26 @@ main section[id],#contact,#top{scroll-margin-top:calc(var(--hh) + var(--mh) + 10
 .hero .lead{max-width:92ch;font-size:17px;line-height:1.6}
 .line-band{margin-top:36px}
 </style>
+<style id="intl-desktop-six-in-row">
+@media (min-width:901px){
+  /* text card on top, full width */
+  #international .intl-grid-reworked{grid-template-columns:1fr;gap:22px;align-items:start}
+  #international .international-copy{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);grid-template-areas:"h p" "h hl";column-gap:clamp(24px,4vw,56px);row-gap:14px;align-items:start;justify-content:stretch}
+  #international .international-copy>h3{grid-area:h;align-self:center}
+  #international .international-copy>p{grid-area:p}
+  #international .international-copy>.intl-highlight{grid-area:hl;margin-top:0}
+  /* six photos side by side under it */
+  #international .intl-equipment-gallery{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;align-content:start}
+  #international .intl-gallery-heading{grid-row:1;margin:0;padding:0 2px 2px;border-top:0}
+  #international .intl-gallery-heading:not(.intl-packaging-heading){grid-column:1/5}
+  #international .intl-gallery-heading.intl-packaging-heading{grid-column:5/7;border-top:0;margin-top:0;padding-top:0}
+  #international .intl-machine-card img,#international .intl-pack-card img{height:clamp(120px,12vw,165px);padding:6px}
+  #international .intl-machine-card figcaption{min-height:56px;padding:9px 10px}
+  #international .intl-machine-card figcaption strong{font-size:12.5px;line-height:1.3}
+  #international .intl-photo-note{grid-column:1/-1}
+}
+</style>
+
 </head>
 <body>
 <header class="site">
