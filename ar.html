@@ -816,16 +816,40 @@ header.site nav.main a{white-space:nowrap!important;font-size:13.5px!important;p
 }
 @media(max-width:900px){#specialist .risk-card{grid-template-rows:none;grid-row:auto}}
 </style>
-<style id="stage-shrink">
-#process .legacy-stage>svg{display:none!important}
-#process .stage-photo{height:170px!important}
-@media(max-width:700px){#process .stage-photo{height:150px!important}}
-</style>
+
 <style id="map-fix">
 .proj:has(img[src*="middle-east-map"]){flex-direction:column!important;align-items:stretch!important}
 .proj img[src*="middle-east-map"]{width:100%!important;flex:none!important;height:auto!important;min-height:0!important;max-height:340px;object-fit:contain!important;background:#dceef7}
 .proj:has(img[src*="middle-east-map"]) .body{flex:none!important;width:100%}
 @media(max-width:700px){.proj{flex-direction:column!important}.proj img{width:100%!important;flex:none!important}}
+</style>
+<style id="stage-photo-back">
+#process .stage-photo{width:100%;height:150px;object-fit:cover;border-radius:12px;margin-bottom:12px;display:block}
+@media(max-width:700px){#process .stage-photo{height:130px}}
+</style>
+<style id="cases-tight">
+@media(min-width:901px){
+#lessons .lesson-card{row-gap:0!important}
+#lessons .lesson-card h4{margin:10px 0 3px!important}
+#lessons .lesson-card p{line-height:1.5!important}
+#lessons .lesson-grid{gap:14px!important}
+}
+</style>
+<style id="proj-uniform">
+@media(min-width:701px){
+.projects .proj{flex-direction:row!important;align-items:stretch!important}
+.projects .proj img{width:46%!important;flex:0 0 46%!important;height:270px!important;max-height:270px!important;object-fit:cover!important}
+.projects .proj img[src*="middle-east-map"]{object-fit:cover!important}
+.projects .proj .body{flex:1!important;align-self:center}
+}
+@media(max-width:700px){.projects .proj{flex-direction:column!important}.projects .proj img{width:100%!important;flex:none!important;height:200px!important;object-fit:cover!important}}
+</style>
+<style id="proj-uniform-2">
+@media(min-width:701px){
+.projects .proj:has(img){flex-direction:row!important;align-items:stretch!important}
+.projects .proj:has(img) img{width:46%!important;flex:0 0 46%!important;height:270px!important;max-height:270px!important;object-fit:cover!important}
+.projects .proj:has(img) .body{flex:1!important;width:auto!important;align-self:center}
+}
 </style>
 </head>
 <body>
